@@ -5,7 +5,7 @@
 ```bash
 pip install kivy pandas plotly openpyxl
 ```
-## Также используется `tkinter` для выбора файла — он обычно встроен в Python.
+Также используется `tkinter` для выбора файла — он обычно встроен в Python.
 
 ### Как запустить
 
