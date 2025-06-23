@@ -45,21 +45,3 @@ datavisual
 | **Отчеты** | Интерактивные HTML | Статичные изображения |
 | **Установка** | 1 команда pip | Сложная настройка |
 
-## 🌟 Пример кода
-
-```python
-from datavisual import Visualizer
-
-# Создание визуализаций
-visualizer = Visualizer("data.csv")
-visualizer.add_histogram("age")
-visualizer.add_scatter("income", "spending")
-report = visualizer.generate_report()
-```
-
-
-
-
-
----
-
